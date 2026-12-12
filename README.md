@@ -1,21 +1,21 @@
 # OPENEXTRA 联网引导器
 
-**当前仅提供 Windows x64 联网引导器 1.0.0。** 正式产品、插件及增量升级包尚未开放。引导器可以检查发布状态，不能单独运行报纸机。
+**Windows x64 · 1.1.0**　可免登录检查官方签名版本并下载安装更新组件。完整产品、各活动插件与素材保持私有。此工具不能独立运行报纸机。
 
-[下载 OPENEXTRA-Online.exe](https://github.com/legithubhh/Extra-Releases/releases/download/online-1.0.0/OPENEXTRA-Online.exe) · [查看发布说明](https://github.com/legithubhh/Extra-Releases/releases/latest)
+[下载 OPENEXTRA-Online.exe](https://github.com/legithubhh/Extra-Releases/releases/download/online-1.1.0/OPENEXTRA-Online.exe) · [查看发布说明](https://github.com/legithubhh/Extra-Releases/releases/latest)
 
-## 使用方法
+## 选择更新方式
 
-1. 在 Windows 10 或 11 的 64 位电脑上下载上方 EXE。需要 .NET Framework 4.8，无需登录 GitHub、安装 Git 或填写令牌。
-2. 在下载目录打开 PowerShell，运行 `Get-FileHash .\OPENEXTRA-Online.exe -Algorithm SHA256`，与下方摘要逐位比对。此版本未使用 Windows Authenticode 签名。若摘要不一致或系统报告风险，请停止运行。
-3. 双击引导器。它通过 HTTPS 读取本仓库的发布说明，在本地核验版本清单的 RSA-SHA256 签名。提示“现仅提供引导器”即检查成功。正式包未开放时，两个下载按钮均不可用。
-4. 点击“检查版本”可重新查询。遇到网络错误，请稍后再试或访问发布说明。请勿向他人提供密码或访问令牌。
+- 已接入更新服务的工作站，请在管理员的「文创插件」页展开「系统更新与软件授权」，点击「检查更新」，确认范围后选择「一键更新」。1.0.0 组件匹配时自动使用 3,657 字节的差量。更新完成后再次检查版本。
+- 单独使用旧引导器时，下载新版 EXE，核对摘要后打开。需要 64 位 Windows 10 或 11 及 .NET Framework 4.8。无需 Git 或 GitHub 登录。
+- 差量 ZIP 由兼容的工作站自动还原，无法单独运行。此版只更新联网组件。未接入更新服务的旧工作站请先联系维护人员，不要用新机安装程序覆盖原站。
+- 在下载目录的 PowerShell 运行 `Get-FileHash .\OPENEXTRA-Online.exe -Algorithm SHA256`，与下表比对。此版本未使用 Authenticode 签名。若摘要不符或系统提示风险，请停止运行。
+- 此工具访问 GitHub 查询和下载公开文件，设备授权留在工作站本地。GitHub 自动生成的源码归档仅包含公开说明。
 
-| 文件 | 字节数 | SHA-256 |
+| 文件 | 字节 | SHA-256 |
 | --- | ---: | --- |
-| OPENEXTRA-Online.exe | 17,920 | `cbefa2e42e4320b864f601dd2c3903dfaa09eb3faae6e9581c7d0a118ffec5eb` |
-
-请只下载上方 EXE。GitHub 自动生成的 ZIP 和 TAR 压缩包仅包含本页说明。引导器不会自动安装程序、修改现有工作站或上传作品。
+| OPENEXTRA-Online.exe | 18,432 | `db8cb7c94aaad7dec6b5f9f947c287dbc55b3f6e0089ff1a0c98299697da3353` |
+| OPENEXTRA-Delta-1.1.0.zip | 3,657 | `6e54722d3502faa6b711d5472526b8c4d7c1d6fb10a916352bf2be73f7a802d9` |
 
 ## 使用许可
 
